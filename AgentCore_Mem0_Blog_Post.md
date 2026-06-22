@@ -72,13 +72,13 @@ Imagine hiring a consultant who forgets every project the moment they walk out t
 
 ## Prerequisites
 
-| Requirement | Notes |
-|---|---|
-| Python 3.11+ | Tested on 3.11 and 3.12 |
-| AWS Account | With Bedrock model access enabled |
-| Amazon Nova Pro access | Enable in Bedrock console → Model Access |
-| Amazon Titan Embed v2 access | Same — enable in Model Access |
-| Docker (optional) | For AgentCore Runtime deployment |
+| Requirement                  | Notes                                    |
+| ---------------------------- | ---------------------------------------- |
+| Python 3.11+                 | Tested on 3.11 and 3.12                  |
+| AWS Account                  | With Bedrock model access enabled        |
+| Amazon Nova Pro access       | Enable in Bedrock console → Model Access |
+| Amazon Titan Embed v2 access | Same — enable in Model Access            |
+| Docker (optional)            | For AgentCore Runtime deployment         |
 
 ---
 
@@ -208,7 +208,7 @@ This means your agent's system prompt becomes:
 3. [orchestrator]   (relevance: 0.79) User asked about Mem0 FAISS integration...
 ```
 
-The agent *knows what it has done before* and builds on it.
+The agent _knows what it has done before_ and builds on it.
 
 ---
 
@@ -418,6 +418,7 @@ aws bedrock-agentcore create-agent-runtime \
 ```
 
 AgentCore Runtime handles:
+
 - **Auto-scaling** based on request volume
 - **Health checks** via your `/health` endpoint
 - **OAuth 2.0** authentication
@@ -456,14 +457,14 @@ Session 3 (Day 3)
 
 ## Production Considerations
 
-| Concern | Local Dev | Production |
-|---|---|---|
-| Vector Store | FAISS on disk | Amazon OpenSearch Serverless |
-| History DB | SQLite | Amazon RDS (PostgreSQL) |
-| Memory Scope | Per-user files | DynamoDB + S3 |
-| Auth | None | AgentCore OAuth 2.0 |
-| Scaling | Single instance | AgentCore Runtime auto-scale |
-| Monitoring | Stdout logs | CloudWatch + X-Ray |
+| Concern      | Local Dev       | Production                   |
+| ------------ | --------------- | ---------------------------- |
+| Vector Store | FAISS on disk   | Amazon OpenSearch Serverless |
+| History DB   | SQLite          | Amazon RDS (PostgreSQL)      |
+| Memory Scope | Per-user files  | DynamoDB + S3                |
+| Auth         | None            | AgentCore OAuth 2.0          |
+| Scaling      | Single instance | AgentCore Runtime auto-scale |
+| Monitoring   | Stdout logs     | CloudWatch + X-Ray           |
 
 ### Swap FAISS for OpenSearch (Production)
 
@@ -509,10 +510,4 @@ Session 3 (Day 3)
 ## Repository
 
 All code from this post is available at:
-**[github.com/sweta-jha/agentcore-mem0-multiagent](https://github.com/sweta-jha/agentcore-mem0-multiagent)**
-
----
-
-*Sweta Jha is a Senior Data Scientist & AI/ML Engineer at Carelon Global Solutions (Elevance Health) and an AWS Community Builder in the AI/ML domain. She builds and publishes production-ready agentic AI systems for AWS builders.*
-
-*Connect on LinkedIn | Follow on AWS Community Builders*
+**[github.com/sweta-jha/agentcore-mem0-multiagent](https://github.com/its-me-sweta/agentcore-_memo-_multiagent)**
